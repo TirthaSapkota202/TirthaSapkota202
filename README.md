@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Tirtharaj Sapkota 👋
 
-<!--
-**TirthaSapkota202/TirthaSapkota202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am into academics with a background in Computer Science, currently expanding my expertise in Sustainability and ESG Data Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+- Sustainability Analytics
+- ESG Reporting
+- Carbon Accounting
+- Power BI
+- Python
+- SQL
+- Data Visualization
+- Machine Learning
+
+## Currently Learning
+- Greenhouse Gas (GHG) Accounting
+- ESG Frameworks
+- Sustainability Reporting
+
+## Tools & Technologies
+- Power BI
+- Python
+- SQL
+- Excel
+- Git & GitHub
+
